@@ -1,0 +1,6 @@
+{
+  "name": "Presensi QR Otomatis",
+  "description": "Aplikasi web presensi siswa otomatis berbasis QR Code dengan pemindaian kamera/USB, deteksi dini kedisiplinan, dan laporan siap cetak.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
